@@ -12,10 +12,10 @@
     "@redflag/db": "workspace:*",
     "@redflag/shared": "workspace:*",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.119.0",
-    "@trpc/client": "^11.28.3",
-    "@trpc/server": "^11.28.3",
-    "superjson": "^2.2.6",
+    "@supabase/supabase-js": "^2.119.2",
+    "@trpc/client": "^11.32.2",
+    "@trpc/server": "^11.32.2",
+    "superjson": "^2.2.7",
     "zod": "^4.6.7"
   },
   "scripts": {
